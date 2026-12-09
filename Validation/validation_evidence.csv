@@ -1,0 +1,9 @@
+check,result,status,description
+Row count,600 rows,PASS,Dataset contains 600 generated ticket records.
+Unique ticket IDs,600 unique IDs,PASS,ticket_id is the unique key.
+Missing ticket IDs,0,PASS,Primary key must not be null.
+Allowed priority values,"Critical, High, Low, Medium",PASS,"Priority is restricted to Critical, High, Medium, Low."
+Allowed status values,"In Progress, Open, Resolved",PASS,Status is restricted to the documented list.
+Resolved timestamp consistency,0 resolved rows missing resolved_at,PASS,Resolved tickets must have resolved_at.
+Negative response times,0,PASS,Response time cannot be negative.
+SLA target validity,"min=4, max=48 hours",PASS,SLA target must be positive.

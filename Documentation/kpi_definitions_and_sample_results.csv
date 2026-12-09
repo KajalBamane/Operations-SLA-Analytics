@@ -1,0 +1,10 @@
+KPI,Definition / Formula,Simulated sample result,Interpretation
+Total Tickets,Count of distinct ticket_id,600.0,Ticket volume in the selected period.
+Resolved Tickets,Count where status = Resolved,506.0,Completed workload.
+Open Tickets,Count where status = Open,26.0,Current unresolved queue.
+In Progress Tickets,Count where status = In Progress,68.0,Work currently being handled.
+SLA Breach Rate,Tickets with sla_breached = 1 / Total Tickets × 100,26.17,Overall breach share in this generated sample; includes aged unresolved tickets.
+Resolved SLA Breach Rate,Resolved tickets with sla_breached = 1 / Resolved Tickets × 100,13.64,Breach rate among completed tickets.
+Average Resolution Time,Average resolution_hours for Resolved tickets,13.93,Average elapsed resolution hours for completed tickets.
+Average First Response Time,Average first_response_minutes / 60,0.48,Average first response time in hours.
+Average CSAT,Average csat_score for Resolved tickets,3.92,Average customer satisfaction score (1–5).
